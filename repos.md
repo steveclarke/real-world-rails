@@ -197,10 +197,6 @@ DBHero is a simple and elegant web interface to extract data clips from your app
 DSDS - Defence Solicitor Request Service - Base App  
 [https://github.com/ministryofjustice/defence-request-service](https://github.com/ministryofjustice/defence-request-service)
 
-### defence-request-service-rota
-Defence Request Service - Rota Handling  
-[https://github.com/ministryofjustice/defence-request-service-rota](https://github.com/ministryofjustice/defence-request-service-rota)
-
 ### forem
 For empowering community 🌱 [https://forem.com](https://forem.com)  
 [https://github.com/forem/forem](https://github.com/forem/forem)

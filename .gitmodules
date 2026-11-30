@@ -330,10 +330,6 @@
 	path = apps/ds-auth
 	url = git@github.com:ministryofjustice/ds-auth.git
 	branch = master
-[submodule "apps/defence-request-service-rota"]
-	path = apps/defence-request-service-rota
-	url = git@github.com:ministryofjustice/defence-request-service-rota.git
-	branch = master
 [submodule "apps/defence-request-service"]
 	path = apps/defence-request-service
 	url = git@github.com:ministryofjustice/defence-request-service.git
