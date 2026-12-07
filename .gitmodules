@@ -936,3 +936,7 @@
 	path = apps/bullet_train
 	url = git@github.com:bullet-train-co/bullet_train.git
 	branch = main
+[submodule "apps/flow"]
+	path = apps/flow
+	url = git@github.com:AixleHQ/flow.git
+	branch = develop

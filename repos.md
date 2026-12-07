@@ -277,6 +277,10 @@ A/B testing for Rails
 Flip lets you declare and manage feature flags, backed by cookies (private testing) and database (site-wide).  
 [https://github.com/pda/flip](https://github.com/pda/flip)
 
+### flow
+Orchestrate coding agents through durable, inspectable workflows (Aixle Flow).
+[https://github.com/AixleHQ/flow](https://github.com/AixleHQ/flow)
+
 ### foodsoft
 Web-based software to manage a non-profit food coop (product catalog, ordering, accounting, job scheduling). [https://foodcoops.net/](https://foodcoops.net/)  
 [https://github.com/foodcoops/foodsoft](https://github.com/foodcoops/foodsoft)
