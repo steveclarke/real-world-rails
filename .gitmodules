@@ -326,18 +326,6 @@
 	path = apps/github-awards
 	url = git@github.com:vdaubry/github-awards.git
 	branch = master
-[submodule "apps/ds-auth"]
-	path = apps/ds-auth
-	url = git@github.com:ministryofjustice/ds-auth.git
-	branch = master
-[submodule "apps/defence-request-service"]
-	path = apps/defence-request-service
-	url = git@github.com:ministryofjustice/defence-request-service.git
-	branch = master
-[submodule "apps/rave-server"]
-	path = apps/rave-server
-	url = git@github.com:ministryofjustice/rave-server.git
-	branch = master
 [submodule "apps/orientation"]
 	path = apps/orientation
 	url = git@github.com:orientation/orientation.git
