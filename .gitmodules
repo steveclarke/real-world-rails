@@ -101,7 +101,7 @@
 [submodule "apps/tracks"]
 	path = apps/tracks
 	url = git@github.com:TracksApp/tracks.git
-	branch = master
+	branch = main
 [submodule "apps/rubygems"]
 	path = apps/rubygems
 	url = git@github.com:rubygems/rubygems.org.git
