@@ -452,6 +452,10 @@ A tool for tracking arbitrary metrics via Slack
 Management application for Mission of Mercy free dental clinics  
 [https://github.com/mission-of-mercy/mission-of-mercy](https://github.com/mission-of-mercy/mission-of-mercy)
 
+### monitormamdani
+Tracks the New York City mayor's campaign promises using press releases, prediction markets and 311 data. [https://monitormamdani.com](https://monitormamdani.com)
+[https://github.com/NicolasMauro/monitormamdani](https://github.com/NicolasMauro/monitormamdani)
+
 ### morph
 Take the hassle out of web scraping [https://morph.io](https://morph.io)  
 [https://github.com/openaustralia/morph](https://github.com/openaustralia/morph)

@@ -928,3 +928,7 @@
 	path = apps/flow
 	url = git@github.com:AixleHQ/flow.git
 	branch = develop
+[submodule "apps/monitormamdani"]
+	path = apps/monitormamdani
+	url = git@github.com:NicolasMauro/monitormamdani.git
+	branch = main
