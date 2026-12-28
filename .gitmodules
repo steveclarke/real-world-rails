@@ -527,7 +527,7 @@
 [submodule "apps/morph"]
 	path = apps/morph
 	url = git@github.com:openaustralia/morph.git
-	branch = main
+	branch = main2026
 [submodule "apps/cuttlefish"]
 	path = apps/cuttlefish
 	url = git@github.com:mlandauer/cuttlefish.git
